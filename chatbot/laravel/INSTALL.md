@@ -168,7 +168,7 @@ Perilaku:
   `GET /portal/asisten/riwayat/{id}` untuk percakapan milik orang lain -> **403** (tidak membocorkan isi); ID tidak ada/bukan angka -> 404.
   Kegagalan menyimpan riwayat tidak menggagalkan jawaban (dicatat di log).
 - **Intent dan keyakinan** ditampilkan di bawah setiap jawaban ("Topik: ... · Keyakinan: NN%"); keyakinan = probabilitas SVM.
-- **Widget** muncul untuk role pekebun di `portal-layout`, `portal-selection-layout`, dan `petani-layout`; tidak untuk konsumen, admin, atau tamu.
+- **Widget** muncul untuk role pekebun di `portal-layout`, `portal-selection-layout`, dan `petani-layout` (halaman `/petani/*` kini dialihkan tim ke halaman unduh aplikasi, jadi praktis hanya halaman portal); tidak untuk konsumen, admin, atau tamu.
 - **Admin** (`/admin/chatbot`, role `admin`): CRUD intent (nama tak dapat diubah; intent bawaan tak dapat dihapus), CRUD dataset (validasi
   panjang/duplikat, tidak boleh diawali `= + - @`), ubah/hapus knowledge base, ekspor CSV (`dataset_latih.csv`, `ood_latih.csv`, opsi hanya yang tervalidasi)
   untuk pelatihan ulang. Perubahan **dataset/intent baru berlaku setelah model dilatih ulang** (`python train.py`); perubahan **knowledge base langsung berlaku**
