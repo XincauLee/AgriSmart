@@ -4,7 +4,7 @@
 |---|---|
 | `ml/` | Prapemrosesan, TF-IDF + SVM, penolakan pertanyaan di luar domain, evaluasi. Data di `ml/data/` adalah DRAF buatan AI, belum divalidasi tim. Latih: `cd ml && python train.py` (menghasilkan `ml/models/`, tidak di-commit). |
 | `service/` | Layanan Flask `/chat` + widget. Lihat `service/README.md`. |
-| `laravel/` | Panduan pemasangan, snippet, dan uji (`tests/api_test.php`, `web_e2e.js`, `web_e2e_lengkap.js`; hanya untuk salinan SQLite, mengubah/menghapus isi tabel). Kode: `app/Http/Controllers/Api/ChatbotDataController.php`, `Portal/AsistenController.php`, `Admin/ChatbotController.php`, `app/Models/Chatbot*.php`, migrasi dan seeder `chatbot_*`. |
+| `laravel/` | Panduan pemasangan dan uji (`tests/api_test.php`, `web_e2e.js`, `web_e2e_lengkap.js`; hanya untuk salinan SQLite, mengubah/menghapus isi tabel). Kode: `app/Http/Controllers/Api/ChatbotDataController.php`, `Portal/AsistenController.php`, `Admin/ChatbotController.php`, `app/Models/Chatbot*.php`, migrasi dan seeder `chatbot_*`. |
 
 Urutan: `php artisan migrate` + `db:seed --class=ChatbotSeeder`, latih model (`ml/`), jalankan `service/`.
 

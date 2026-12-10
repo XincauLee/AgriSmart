@@ -5,16 +5,21 @@ terautentikasi, sesuai rancangan Bab 3 (jawaban dinamis lewat endpoint API, buka
 langsung ke database). Endpoint data modul **baca-saja**. Versi lengkap menambah modul chatbot sendiri (6 tabel berawalan `chatbot_`,
 riwayat percakapan, panel admin); lihat bagian "Versi lengkap" di bawah. Tabel dan data modul tim tidak diubah.
 
-## Yang berubah di AgriSmart (3 hal saja)
+## Status pemasangan
 
-| # | File | Perubahan |
-|---|---|---|
-| 1 | `app/Http/Controllers/Api/ChatbotDataController.php` | File **baru**: salin apa adanya |
-| 2 | `routes/api.php` | Tambah 1 import + 1 blok rute (isi di `routes_snippet.php.txt`) |
-| 3 | `app/Providers/AppServiceProvider.php` | Tambah 1 rate limiter bernama `chatbot` (isi di `appserviceprovider_snippet.php.txt`) |
+Seluruh kode chatbot **sudah terpasang di repo AgriSmart (main tim)**; tidak ada lagi yang perlu ditempel manual.
+Letaknya (semua ikut `git`):
 
-Setelah menempel: `php artisan route:clear` lalu `php artisan route:list --path=chatbot`
-(harus muncul 6 rute).
+| Bagian | Lokasi |
+|---|---|
+| Endpoint data modul (baca-saja) | `app/Http/Controllers/Api/ChatbotDataController.php`, rute `/api/chatbot/*` di `routes/api.php` |
+| Pembatas laju `chatbot` (30/menit/pengguna) | `app/Providers/AppServiceProvider.php` |
+| Widget + riwayat percakapan | `public/chatbot/widget.js|css`, `resources/views/partials/asisten-widget.blade.php`, `app/Http/Controllers/Portal/AsistenController.php` |
+| Panel admin chatbot + Latih Model | `app/Http/Controllers/ADM/ChatbotController.php`, `ChatbotModelController.php` |
+| Layanan Flask + model ML | `chatbot/service/`, `chatbot/ml/` (model hasil latih tidak disimpan di git) |
+
+Setelah `git pull`: `composer install`, `php artisan migrate`, lalu `php artisan route:list --path=chatbot`
+(harus muncul rute chatbot). Langkah menjalankan secara lokal: `chatbot/UJI-LOCALHOST.md`.
 
 ## Endpoint
 
@@ -68,7 +73,7 @@ Catatan penting:
    admin/layanan), karena isolasi data bergantung pada token itu. Bagaimana widget web mendapat token (sesi web
    vs token Sanctum) perlu disepakati dengan tim.
 4. **429.** Tangani dengan pesan sopan ("terlalu banyak permintaan, coba sebentar lagi"). Satu pertanyaan chatbot = 1 panggilan
-   endpoint, jadi 30/menit cukup longgar; ubah di `appserviceprovider_snippet.php.txt` bila perlu.
+   endpoint, jadi 30/menit cukup longgar; ubah di `app/Providers/AppServiceProvider.php` (limiter `chatbot`) bila perlu.
 
 ## Modul hama dan penyakit
 
