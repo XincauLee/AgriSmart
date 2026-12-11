@@ -7,6 +7,8 @@ Format baris: (kode sumber, bab/subbab, halaman cetak, intent, topik, kb, [perta
 """
 
 SUMBER = {
+    "A": ("Buku Lapang Budidaya Durian", "Direktorat Buah dan Florikultura", 2021,
+          "Direktorat Jenderal Hortikultura, Kementerian Pertanian"),
     "B": ("Panduan Praktis Budidaya Durian", "Santoso, P. J.", 2016,
           "Pusat Penelitian dan Pengembangan Hortikultura, Badan Penelitian dan Pengembangan Pertanian, Kementerian Pertanian"),
     "C": ("Teknologi Produksi melalui Pengaturan Fase Pembungaan dan Pembuahan Durian", "Nuraini, F., Fajarsari, I. M., Rosita, D., dan Cahyani, E. N.", 2023,

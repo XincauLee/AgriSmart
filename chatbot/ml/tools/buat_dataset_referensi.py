@@ -24,6 +24,7 @@ DATA = os.path.join(HERE, "..", "data")
 from sumber_referensi_1 import A, BIBIT, G, K, P, PENYAKIT, SUMBER  # noqa: E402
 from sumber_referensi_2 import PERAWATAN  # noqa: E402
 from sumber_referensi_3 import GEJALA  # noqa: E402
+from sumber_referensi_4 import BIBIT_A, GEJALA_A, PENYAKIT_A, PERAWATAN_A  # noqa: E402
 
 MODUL = {A: "pembibitan", P: "pertumbuhan", K: "hama_penyakit", G: "hama_penyakit"}
 GAYA = {"F": "formal", "S": "sehari-hari", "P": "petani"}
@@ -41,7 +42,7 @@ def norm(t):
 
 def kumpulkan():
     rows, n = [], 0
-    for t in BIBIT + PENYAKIT + PERAWATAN + GEJALA:
+    for t in BIBIT + BIBIT_A + PENYAKIT + PENYAKIT_A + PERAWATAN + PERAWATAN_A + GEJALA + GEJALA_A:
         src, bab, hal, intent, topik, kb, qs = t
         judul, penulis, tahun, penerbit = SUMBER[src]
         for q in qs:
