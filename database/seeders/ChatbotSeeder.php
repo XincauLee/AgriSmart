@@ -49,6 +49,18 @@ class ChatbotSeeder extends Seeder
         'Belum diisi; menunggu validasi pengembang modul hama dan penyakit',
     ];
 
+    /**
+     * Isi awal versi sebelumnya (gaya baku): diperbarui ke gaya santai HANYA bila teksnya masih persis sama
+     * (dicek lewat hash), jadi hasil edit admin tidak pernah tertimpa walau kolom referensinya tidak diubah.
+     */
+    private const REF_GAYA_LAMA = 'Draf AI berdasarkan panduan Kementan/BSIP; perlu validasi ahli budidaya';
+    private const HASH_GAYA_LAMA = [
+        'cara_memilih_bibit' => '4072e8135575de52161316aed00ef01a8aa60deb7a170af27f7a0c1a4e043bfa',
+        'panduan_perawatan' => 'f56ae911518c049e665e826e704f49301ed01995bd7a15e7d6a53ca1daf5259d',
+        'panduan_umum_penyakit' => '81fd81da26f2ec3ac0a1e71ea697f551baf1512955f6d43b92215d9719dbf65a',
+        'identifikasi_gejala' => 'b94e6f323a157ac1c46db5b5cf2fce1332c5eae938a2a771e0339fceef964062',
+    ];
+
     /** Intent yang knowledge base-nya diisi dari chatbot/service/knowledge_id.json (satu sumber teks, format [umum] / [kata: ...]). */
     private const KB_INTENT = ['cara_memilih_bibit', 'panduan_perawatan', 'panduan_umum_penyakit', 'identifikasi_gejala'];
 
@@ -122,7 +134,9 @@ class ChatbotSeeder extends Seeder
             $kb = ChatbotKnowledgeBase::where('id_intent', $intents[$intent]->id_intent)->first();
             if (!$kb) {
                 ChatbotKnowledgeBase::create(['id_intent' => $intents[$intent]->id_intent, 'jawaban' => $jawaban, 'sumber_referensi' => $ref]);
-            } elseif (in_array($kb->sumber_referensi, self::REF_LAMA, true)) {      // masih isi awal lama -> perbarui; hasil edit admin dibiarkan
+            } elseif (in_array($kb->sumber_referensi, self::REF_LAMA, true)
+                || ($kb->sumber_referensi === self::REF_GAYA_LAMA
+                    && hash('sha256', (string) $kb->jawaban) === (self::HASH_GAYA_LAMA[$intent] ?? null))) {   // masih isi awal lama -> perbarui; hasil edit admin dibiarkan
                 $kb->update(['jawaban' => $jawaban, 'sumber_referensi' => $ref]);
             }
         }
