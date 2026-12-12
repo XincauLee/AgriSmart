@@ -43,6 +43,20 @@ Cukup timpa file di `data/` dengan kolom yang sama, lalu jalankan `train.py` lag
 | `ood_latih.csv` | *(opsional)* contoh `out_of_domain` untuk melatih kelas ke-11; tanpanya hanya varian V0/V1 yang tersedia |
 | `uji_akhir_v2.csv` | *(opsional)* uji kedua yang belum pernah dilihat; bila ada, jadi angka utama |
 
+### Tata letak data saat ini (dataset referensi)
+
+`dataset_latih.csv`, `validasi_threshold.csv`, dan `uji_akhir_v3.csv` disusun ulang oleh `tools/susun_data_eksperimen.py`:
+
+- Intent pengetahuan (`cara_memilih_bibit`, `panduan_perawatan`, `panduan_umum_penyakit`, `identifikasi_gejala`) berasal dari
+  `dataset_referensi_lengkap.csv` (608 pertanyaan dari empat referensi Kementan A-D, kolom `sumber_data` = `referensi_A`..`referensi_D`).
+- Enam intent API berasal dari pertanyaan buatan yang dicocokkan tim dengan fitur modul (`sumber_data` = `fitur_modul`); OOD `ood_buatan`.
+- Pertanyaan referensi dikelompokkan per topik (`kelompok`); topik yang pertanyaannya saling mirip digabung, lalu **satu kelompok
+  hanya masuk satu bagian** (latih, validasi, atau uji, sekitar 60/20/20 per intent, seed 42), sehingga uji berisi topik yang belum dilihat model.
+- `train.py` memakai Stratified **Group** 5-Fold bila kolom `kelompok` terisi (pertanyaan satu topik tidak terpisah antar lipatan).
+- `split_referensi.csv` dan `split_laporan.json` mencatat pembagiannya. Data lama diarsipkan di `data/arsip_dataset_lama/`, hasil lama di `arsip_eksperimen_lama/`
+  (angka lama milik model lama, jangan dipakai untuk model baru).
+- `uji_akhir.csv` (v1) dan `uji_akhir_v2.csv` sudah pernah dilihat selama pengembangan; angka utama adalah `uji_akhir_v3.csv`.
+
 Isi `ood_latih.csv` dengan pertanyaan di luar domain yang **mirip** domain juga (tanaman lain, kebun lain, harga
 komoditas lain), bukan hanya topik jauh seperti politik atau masakan. Itulah yang sulit ditolak.
 Untuk data final, buat `uji_akhir` baru yang tidak pernah dipakai selama pengembangan.

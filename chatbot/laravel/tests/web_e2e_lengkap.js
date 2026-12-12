@@ -71,11 +71,11 @@ const csrfOf = async p => (await p.content()).match(/name="csrf-token" content="
   /* format jawaban panjang: langkah bernomor, huruf tebal, subjudul, poin; semua node teks (bukan HTML) */
   const tanam = await ask(A.p, 'cara menanam durian yang benar');
   const bTanam = A.p.locator('.cbw-log .cbw-bot').last();
-  check('jawaban cara menanam tampil sebagai 5 langkah bernomor', (await bTanam.locator('.cbw-nm').count()) === 5, tanam.slice(0, 150));
+  check('jawaban cara menanam tampil sebagai 7 langkah bernomor', (await bTanam.locator('.cbw-nm').count()) === 7, tanam.slice(0, 150));
   check('teks **tebal** tampil sebagai huruf tebal, tanda ** tidak terlihat', (await bTanam.locator('strong').count()) >= 2 && !tanam.includes('**'), tanam.slice(0, 150));
   const kanker = await ask(A.p, 'apa itu kanker batang');
   const bKanker = A.p.locator('.cbw-log .cbw-bot').last();
-  check('jawaban panjang (kanker batang) punya 3 subjudul dan banyak poin', (await bKanker.locator('.cbw-h').count()) === 3 && (await bKanker.locator('.cbw-li').count()) >= 8, kanker.slice(0, 150));
+  check('jawaban panjang (kanker batang) punya 2 subjudul dan banyak poin', (await bKanker.locator('.cbw-h').count()) === 2 && (await bKanker.locator('.cbw-li').count()) >= 8, kanker.slice(0, 150));
   check('tanda ## tidak tampil mentah', !kanker.includes('##'), kanker.slice(0, 150));
   check('jawaban data memakai poin dan angka tebal (stok bibit)', await (async () => { await ask(A.p, 'berapa stok bibit musang king'); const b = A.p.locator('.cbw-log .cbw-bot').last(); return (await b.locator('strong').count()) >= 1 && (await b.locator('.cbw-li').count()) >= 1; })());
   check('setelah percakapan mulai, baris saran muncul', await A.p.locator('.cbw-chips').isVisible());
@@ -317,13 +317,13 @@ const csrfOf = async p => (await p.content()).match(/name="csrf-token" content="
   await Promise.all([P.waitForNavigation(), P.click('button:has-text("Hapus knowledge base ini")')]);
   await sleep(3000);
   const kbK = await ask(A.p, 'bagaimana cara memilih bibit durian yang bagus');
-  check('KB dihapus -> chatbot memakai teks cadangan', !kbK.includes('BARU-KB-123') && kbK.includes('Ciri bibit yang berkualitas'), kbK.slice(0, 100));
+  check('KB dihapus -> chatbot memakai teks cadangan', !kbK.includes('BARU-KB-123') && kbK.includes('Spesifikasi benih durian yang baik'), kbK.slice(0, 100));
 
   console.log('== Ekspor CSV ==');
   const ex = await ADM.ctx.request.get(BASE + '/admin/chatbot/export/latih');
   const csv = await ex.text();
   check('ekspor latih: header sesuai train.py', csv.split('\n')[0].trim() === 'teks_pertanyaan,intent,sumber_modul,status_validasi', csv.split('\n')[0]);
-  check('ekspor latih: tanpa kelas out_of_domain, 2117 baris', !csv.includes(',out_of_domain,') && csv.trim().split('\n').length === 2118, csv.trim().split('\n').length);
+  check('ekspor latih: tanpa kelas out_of_domain, 1513 baris', !csv.includes(',out_of_domain,') && csv.trim().split('\n').length === 1514, csv.trim().split('\n').length);
   check('ekspor latih: header unduhan + no-store', /attachment/.test(ex.headers()['content-disposition'] || '') && /no-store/.test(ex.headers()['cache-control'] || ''));
   const eo = await (await ADM.ctx.request.get(BASE + '/admin/chatbot/export/ood')).text();
   check('ekspor ood: hanya out_of_domain, 1074 baris', eo.trim().split('\n').length === 1075 && !eo.includes(',stok_bibit,'), eo.trim().split('\n').length);
