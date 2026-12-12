@@ -37,7 +37,7 @@ from sklearn.base import clone
 from sklearn.metrics import (accuracy_score, classification_report,
                              confusion_matrix, f1_score,
                              precision_recall_fscore_support)
-from sklearn.model_selection import StratifiedKFold
+from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold
 
 from ood import (METHODS, OOD, SEED, USES_OOD_CLASS, USES_SIM, ChatbotModel, build_pipeline, decide,
                  features, metrics, reference_matrix, select)
@@ -161,9 +161,20 @@ def main():
     base = build_pipeline(args.stopwords, not args.no_slang)
 
     # ================== 1. Stratified 5-Fold CV (intent in-domain) ==================
-    skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
+    # Bila data latih punya kolom `kelompok` (variasi pertanyaan dari topik yang sama), lipatan dibuat per kelompok
+    # supaya parafrasa satu topik tidak tersebar ke lipatan latih dan lipatan uji (Stratified Group K-Fold).
+    grouped = "kelompok" in train.columns and train["kelompok"].fillna("").ne("").any()
+    if grouped:
+        groups = train["kelompok"].fillna("").to_numpy()
+        groups = np.where(groups == "", np.arange(len(groups)).astype(str), groups)   # tanpa kelompok -> satu baris satu kelompok
+        skf = StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=SEED)
+        splits = skf.split(X, y, groups)
+        print("  validasi silang: Stratified Group 5-Fold (per kelompok topik)")
+    else:
+        skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
+        splits = skf.split(X, y)
     rows, cv_true, cv_pred, cv_text = [], [], [], []
-    for k, (tr, va) in enumerate(skf.split(X, y), 1):
+    for k, (tr, va) in enumerate(splits, 1):
         t0 = time.time()
         pipe = clone(base).fit(X[tr], y[tr])          # TF-IDF hanya di-fit pada data latih fold
         pred = pipe.predict(X[va])
@@ -292,7 +303,8 @@ def main():
         "numpy": np.__version__, "pandas": pd.__version__,
         "konfigurasi": {"tfidf": {"ngram_range": [1, 2], "sublinear_tf": True},
                         "svm": {"kernel": "linear", "C": 1.0, "probability": True, "random_state": SEED},
-                        "cv": {"n_splits": 5, "shuffle": True, "random_state": SEED},
+                        "cv": {"n_splits": 5, "shuffle": True, "random_state": SEED,
+                               "metode": "StratifiedGroupKFold" if grouped else "StratifiedKFold"},
                         "stopwords": stop_label, "slang": not args.no_slang,
                         "koreksi_typo": {"kamus_sastrawi": True, "aturan_ketat": True}},
         "ood": {"varian": method, "tau_p": tau_p, "tau_s": tau_s}, "kelas_in_domain": intents,
@@ -318,7 +330,7 @@ Dibuat: {meta['dibuat']} | scikit-learn {sklearn.__version__} | sumber stopword:
 Data: {', '.join(f'{k} {len(d)}' for k, d in D.items())}; {len(intents)} intent.
 PERINGATAN: bila data masih draf buatan AI, angka di sini bukan hasil untuk skripsi. Jalankan ulang dengan data tim.
 
-## 1. Stratified 5-Fold Cross-Validation (data latih, 10 intent)
+## 1. Stratified 5-Fold Cross-Validation (data latih, 10 intent; metode: {'Group (per kelompok topik)' if grouped else 'biasa'})
 {md_table(per_fold.drop(columns='detik'))}
 
 Rata-rata ± std: accuracy {summ.iloc[0].rata_rata:.4f} ± {summ.iloc[0]['std']:.4f}; F1 macro {summ.iloc[3].rata_rata:.4f} ± {summ.iloc[3]['std']:.4f}

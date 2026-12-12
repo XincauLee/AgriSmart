@@ -1,4 +1,25 @@
 teks_pertanyaan,aktual,prediksi_akhir,prediksi_model,probabilitas,kemiripan
-akar duren busuk gmn,identifikasi_gejala,panduan_umum_penyakit,panduan_umum_penyakit,0.578,0.5706
-berapa tinggi bibit yang pas ditanam,cara_memilih_bibit,stok_bibit,stok_bibit,0.8095,0.5607
-berapa lama waktu durian mulai berbuah dari bibit sambung,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.8306,0.642
+Bibit durian setinggi apa yang sebaiknya dibeli?,cara_memilih_bibit,stok_bibit,stok_bibit,0.5126,0.3982
+Bibit duren yang dikirim jauh itu perlu diadaptasikan dulu nggak?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.4565,0.3687
+Bibit durian hasil cangkok itu seperti apa yang layak dipakai?,cara_memilih_bibit,stok_bibit,stok_bibit,0.7165,0.3938
+"Kalau ada bibit duren yang mati, perlu nyiapin bibit cadangan berapa persen?",cara_memilih_bibit,stok_bibit,stok_bibit,0.9508,0.6506
+Apa langkah pengendalian kutu putih yang disarankan pada tanaman durian?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.3035,0.3858
+Apa hubungan semut dengan kutu putih di tanaman durian?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.4382,0.3552
+Kutu putih di duren bisa diberantas pakai minyak goreng nggak?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.7995,0.3843
+Apa itu penyakit mati pohon (die-back) pada durian?,panduan_umum_penyakit,status_pertumbuhan,status_pertumbuhan,0.75,0.4165
+Penyakit die-back duren itu penyebabnya apa?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9377,0.2392
+Buah durian mengkal itu maksudnya bagaimana?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.851,0.5517
+Apa yang dimaksud dengan daging buah durian terbakar?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9076,0.5454
+Apa kaitan hara dan air dengan daging buah durian terbakar?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9893,0.5113
+Apa itu ulat daun Marumba dyras pada durian?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9846,0.3097
+Kutu putih di durian bisa disemprot pakai deterjen nggak?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.7298,0.4139
+Musuh alami kutu putih di kebun duren itu apa ya?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.8677,0.4161
+"Kalau di sekitar lahan sudah ada pohon durian, apakah itu tanda lahannya cocok?",panduan_perawatan,status_pertumbuhan,status_pertumbuhan,0.3398,0.4395
+Duren bisa ditumpangsari sama tanaman lain nggak?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.803,0.3174
+Bagaimana pemberian nutrisi dan penyiraman untuk mempercepat pertumbuhan batang dan cabang durian?,panduan_perawatan,panduan_umum_penyakit,panduan_umum_penyakit,0.5348,0.3712
+Cabang apa saja yang dipangkas dari benih durian saat masih di polibag?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.4905,0.5338
+Tunas yang tumbuh di bawah sambungan bibit duren perlu dibuang nggak?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.6224,0.3033
+Apa perlakuan khusus bila benih durian terpaksa ditanam di luar musim hujan?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.5747,0.3473
+Pucuk batang bibit durian dipangkas setinggi apa dari tunas?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.7591,0.3405
+"Ada lapisan seperti sarang laba-laba di cabang durian yang mengeras, penyakit apa itu?",identifikasi_gejala,panduan_umum_penyakit,panduan_umum_penyakit,0.8004,0.3645
+harga pupuk urea subsidi,out_of_domain,harga_produk,harga_produk,0.5521,0.5174

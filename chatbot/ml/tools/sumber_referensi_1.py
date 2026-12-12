@@ -100,7 +100,7 @@ PENYAKIT = [
         "S|Bagaimana cara mengendalikan kutu loncat Allocaridara malayensis?",
         "P|Ada musuh alami kutu loncat di duren nggak?"]),
     ("B", "Bab XVII Kutu putih", "58", K, "kutu putih (mealybug)", "y", [
-        "F|Bagaimana cara mengendalikan kutu putih pada durian?",
+        "F|Apa langkah pengendalian kutu putih yang disarankan pada tanaman durian?",
         "S|Apa hubungan semut dengan kutu putih di tanaman durian?",
         "P|Kutu putih di duren bisa diberantas pakai minyak goreng nggak?"]),
     ("B", "Bab XVII Mati pohon (die-back)", "59-60", K, "penyakit mati pohon (die-back), Pythium", "n", [

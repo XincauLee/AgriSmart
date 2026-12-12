@@ -33,7 +33,8 @@ KB = {"y": "sudah", "s": "sebagian", "n": "belum"}
 KONTEKS = re.compile(
     r"duri[ae]n|duren|durian|musang king|monthong|phytophthora|pythium|upasia|mudaria|marumba|tirathaba|hypoperigea|prays|xyleutes|"
     r"allocaridara|pseudococcus|die-back|canker|surjan|in-off season|early-season|late-season", re.I)
-FILES_LAMA = ["dataset_latih.csv", "ood_latih.csv", "dataset_validasi.csv", "uji_akhir_v3.csv"]
+FILES_LAMA = ["ood_latih.csv", "dataset_validasi.csv", "uji_akhir.csv", "uji_akhir_v2.csv", "arsip_dataset_lama/dataset_latih.csv",
+              "arsip_dataset_lama/validasi_threshold.csv", "arsip_dataset_lama/uji_akhir_v3.csv"]
 
 
 def norm(t):
