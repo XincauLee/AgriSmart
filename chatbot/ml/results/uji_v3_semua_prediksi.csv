@@ -1,267 +1,267 @@
 teks_pertanyaan,aktual,prediksi_akhir,prediksi_model,probabilitas,kemiripan
-Apakah varietas durian perlu disesuaikan dengan agroklimat lokasi tanam?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.885,0.3182
-Varietas durian apa yang cocok dengan kondisi lahan di daerah saya?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9777,0.3425
-Duren varietas apa yang pas ditanam di dataran rendah?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.706,0.2755
-Apa yang dimaksud dengan durian genjah dan bagaimana ciri varietas Lai Mahakam?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9962,0.4937
-Ada varietas durian yang pohonnya semi perdu dan cepat berbuah?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.5934,0.2809
-Apa keistimewaan duren Lai Mahakam?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.9167,0.4269
-Apakah ada jenis durian lain yang belum terdaftar di Kementerian Pertanian?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.5701,0.4978
-Duren kampung yang nggak ada di daftar resmi itu masih boleh ditanam nggak?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.7955,0.3502
-Mengapa durian yang langsung ditanam dari biji kurang dianjurkan?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.4062,0.4351
-Tanam durian dari biji aja kenapa hasilnya bisa beda dari pohon induknya?,cara_memilih_bibit,status_pertumbuhan,status_pertumbuhan,0.5837,0.3468
-Duren dari biji itu lama berbuahnya nggak?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.6437,0.2417
-Berapa tinggi minimal bibit durian bersertifikat yang boleh disalurkan?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8874,0.4481
-Bibit durian baru boleh dijual kalau sudah setinggi apa dari tempat sambungannya?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.997,0.4056
-Bibit duren yang sudah layak dijual itu tingginya minimal berapa?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9853,0.3067
-Pada umur berapa batang bawah durian siap disambung pucuk atau diokulasi?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9979,0.427
-Biji durian disemai berapa bulan dulu sebelum disambung?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8561,0.4093
-Batang bawah duren umur segimana baru bisa diokulasi?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9975,0.3878
-Dari pohon seperti apa batang atas atau entres durian sebaiknya diambil?,cara_memilih_bibit,status_pertumbuhan,status_pertumbuhan,0.5275,0.3106
-Entres durian untuk disambung itu harus dari pohon induk yang bagaimana?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8465,0.3653
-Mata tunas duren buat okulasi sebaiknya diambil dari pohon yang gimana?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8566,0.3568
-Bagaimana ciri pohon induk yang baik sebagai sumber entres durian?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9405,0.6607
-Pohon induk durian untuk ambil entres itu harus yang seperti apa?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.707,0.5078
-Buah durian mengkal itu maksudnya bagaimana?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.9858,0.5691
-Apa penyebab dan cara mencegah buah durian mengkal?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9719,0.4341
-Apa itu ulat daun Marumba dyras pada durian?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9899,0.2641
-Bagaimana pengendalian ulat daun pada durian secara biologi?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.8492,0.2949
-Apa itu penggerek buah Tirathaba ruptilinea pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9994,0.5094
-Bisakah semut rang-rang membantu mengendalikan penggerek buah durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9984,0.5979
-Cara ngendaliin ulat Tirathaba di duren gimana?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.8254,0.504
-"Bagaimana pengendalian kutu putih (Pseudococcus sp.) secara fisik, biologi, dan kimia?",panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9969,0.4024
-Apakah kehadiran semut dan jelaga hitam ada hubungannya dengan kutu putih pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.7994,0.5262
-Bagaimana pengendalian fisik dan biologi terhadap kutu putih pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9977,0.4112
-Kutu putih di durian bisa disemprot pakai deterjen nggak?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9775,0.4646
-Musuh alami kutu putih di kebun duren itu apa ya?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.992,0.6189
-Bagaimana cara mengelola kanker batang pada durian yang disebabkan Phytophthora palmivora?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9999,0.4004
-Kulit batang durian yang sakit dikerok bentuknya gimana lalu diolesi apa?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.6995,0.2991
-Trichoderma buat duren itu ditaburkan kapan?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.9963,0.275
-Apa penyebab antraknosa pada bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9157,0.4948
-Antraknosa di durian itu penyakit apa sebenarnya?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9054,0.3
-Penyakit antraknosa di duren muda itu gara-gara jamur apa?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.8597,0.6721
-Apa itu kutu loncat Allocaridara pada bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9698,0.6295
-Hama apa yang paling banyak menyerang bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9761,0.5738
-Kutu loncat di bibit duren itu kapan paling banyak?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.8965,0.4772
-Musuh alami apa saja yang dapat mengendalikan penggerek buah durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9987,0.4152
-Buah durian busuk karena penggerek itu sebaiknya diapakan?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9582,0.3981
-Bagaimana pengendalian busuk akar durian melalui drainase dan pemilihan batang bawah?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9032,0.5671
-Duren yang akarnya busuk itu sebaiknya dicabut atau dirawat?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9257,0.4665
-Apa saja model pengairan untuk kebun durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9891,0.4393
-Penyiraman kebun durian bisa pakai sprinkler atau tetes?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9647,0.2856
-"Nyiram duren enaknya pakai cara apa, manual atau pakai sprinkler?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9699,0.2479
-Apa fungsi tanaman pendahulu bagi durian muda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9849,0.3168
-"Pisang itu ditanam dulu sebelum durian, untuk apa?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9002,0.2477
-Duren muda perlu ditanami pisang dulu nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9784,0.3066
-Tanaman apa saja yang dapat ditumpangsarikan di kebun durian muda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.996,0.3563
-Penutup tanah yang cocok untuk kebun durian apa saja?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9891,0.4828
-Di sela-sela duren muda boleh ditanami jagung atau kacang nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9395,0.2488
-Bagaimana cara memangkas pohon durian dewasa?,panduan_perawatan,status_pertumbuhan,status_pertumbuhan,0.588,0.5514
-"Pohon durian yang sudah besar dipangkas supaya sinar matahari masuk, caranya bagaimana?",panduan_perawatan,status_pertumbuhan,status_pertumbuhan,0.4593,0.2882
-"Duren udah gede daunnya rimbun banget, mangkasnya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9791,0.3412
-Apa manfaat pemberian mulsa pada kebun durian saat kemarau?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9728,0.2854
-Mulsa untuk durian bisa pakai jerami atau sekam?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9397,0.3532
-"Biar tanah duren nggak kering pas kemarau, dimulsa pakai apa?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9973,0.2628
-Bagaimana pemupukan durian pada tahun pertama dan kedua?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9415,0.3692
-Durian umur setahun dua tahun dikasih pupuk apa dan kapan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8862,0.4052
-"Duren yang masih muda, di tahun pertama dan kedua, dipupuk kompos kapan?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8775,0.3734
-Kapan pupuk NPK mulai diberikan pada tanaman durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9621,0.4608
-"Durian tahun ketiga dipupuk NPK bersama kompos dan kapur dolomit, caranya bagaimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7779,0.3057
-Apa yang dimaksud dengan produksi durian in-off season?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9624,0.5102
-Bagaimana cara membuat durian berbuah di luar musim?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9939,0.2763
-"Duren bisa dibuat berbuah di luar musim nggak, caranya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9973,0.3213
-Bagaimana mempercepat tanaman durian memasuki fase generatif?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9249,0.444
-Naungan dan penyinaran pada durian muda diatur bagaimana?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.983,0.3939
-Bagaimana pengaturan pemupukan untuk inisiasi pembungaan durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9719,0.3495
-Pupuk apa yang diberikan sebelum durian berbunga?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9623,0.4406
-Pemupukan P-1 dan P-2 pada duren itu maksudnya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9207,0.2925
-Bagaimana mengatur blok tanam durian agar waktu masak buahnya berbeda-beda dalam satu kebun?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9974,0.3
-"Biar panen duren di kebun nggak barengan, blok tanamnya diatur gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9976,0.3659
-Bagaimana pengaruh ketinggian tempat terhadap waktu panen durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9978,0.4617
-Waktu panen durian di tiap wilayah dan ketinggian itu sama atau beda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9854,0.4482
-Apa fungsi zat pengatur tumbuh (ZPT) pada pembungaan durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.638,0.2338
-Apa risiko memakai ZPT berlebihan pada durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9328,0.2745
-Pakai ZPT buat duren itu syaratnya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9875,0.2676
-Bagaimana cara memelihara bunga durian agar tidak gugur?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.6274,0.3451
-Apa yang perlu dilakukan untuk menjaga bunga durian dari serangan hama?,panduan_perawatan,panduan_umum_penyakit,panduan_umum_penyakit,0.5016,0.5312
-Bagaimana penetapan dosis pemupukan P-3 pada durian berdasarkan lingkar batang?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9651,0.3942
-Pupuk P-3 buat duren dosisnya ditentuin dari apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9986,0.2872
-Bagaimana menentukan waktu panen durian sesuai tujuan pasar?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9955,0.3897
-Buah durian yang layak dipanen cirinya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7413,0.3568
-Bagaimana persiapan lubang tanam durian pada sistem surjan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9972,0.4083
-"Duren di rawa ditanam rapat nggak, lubang tanamnya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9994,0.4224
-Bagaimana tahapan menanam benih durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9053,0.3987
-Bibit durian di rawa perlu ditopang ajir dan diberi naungan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.4973,0.3993
-Jenis pupuk apa yang dibutuhkan tanaman durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9997,0.4282
-Pupuk makro dan mikro untuk durian itu apa saja?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9291,0.4764
-Duren perlu analisa tanah dulu sebelum dipupuk nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9961,0.4326
-Apa manfaat pembumbunan bagi akar dan tanah pada durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8039,0.2725
-Bagaimana pengairan durian menurut fase pertumbuhan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8071,0.4553
-"Menyiram durian lewat drip irigasi atau sprinkler, bagaimana tahapannya?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.937,0.3517
-Pada jenis durian apa penyerbukan buatan diperlukan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9821,0.4354
-Bagaimana tahapan penyerbukan buatan pada durian memakai serbuk sari?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.994,0.4189
-Bagaimana perawatan bunga dan bakal buah durian dari gangguan hama dan penyakit?,panduan_perawatan,panduan_umum_penyakit,panduan_umum_penyakit,0.9408,0.5793
-"Berapa pilihan jarak tanam durian untuk lahan kering, lahan miring, dan lahan basah?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9831,0.4311
-Jarak tanam durian yang biasa dipakai di kebun itu berapa meter?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9592,0.6336
-"Duren ditanam rapat atau jarang, mana yang dianjurkan buku lapang?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9918,0.3665
-Apa yang dimaksud dengan sistem Ultra High Density Plantation pada budidaya durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7691,0.4577
-Triple Trees Planting itu cara tanam durian yang seperti apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9945,0.3775
-Tanam duren tiga pohon dalam satu rumpun itu gimana polanya?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7645,0.4061
-Apa fungsi lubang biopori di dasar lubang tanam durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.992,0.3508
-Lubang biopori itu perlu dibuat nggak waktu nanam durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9998,0.3584
-Apa perlakuan khusus bila benih durian terpaksa ditanam di luar musim hujan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.6995,0.2965
-"Nanam duren pas musim kemarau, nyiramnya gimana biar nggak mati?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9864,0.3626
-Bagaimana cara membentuk cabang durian ke arah luar dengan kawat pada sistem Triple Trees Planting?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9908,0.4217
-Cabang duren dililit kawat itu buat apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9878,0.468
-Bagaimana rekomendasi pemupukan durian produktif melalui fertigasi pada setiap stadia pertumbuhan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9221,0.2768
-Pupuk lewat air siraman buat duren yang lagi berbuah itu aturannya gimana?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9966,0.3238
-Bagaimana cara menyiangi gulma pada tanaman durian muda dan tanaman dewasa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9947,0.572
-Boleh nggak pakai herbisida buat bersihin rumput di kebun durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.987,0.2618
-Rumput di bawah pohon duren dewasa enaknya dibabat pakai apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7427,0.2435
-Apa yang dimaksud pola pemangkasan satu-nol-satu pada tanaman durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9879,0.2685
-Pucuk batang bibit durian dipangkas setinggi apa dari tunas?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.907,0.3107
-Bekas pangkasan duren sebaiknya ditutup pakai apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9969,0.3048
-"Pucuk durian pertumbuhannya terhambat dan bunga atau buah mudanya rontok, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9491,0.2438
-"Duren pucuknya nggak tumbuh bagus, bunga sama buah mudanya rontok, kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.8243,0.2821
-"Ujung buah durian membusuk dan keluar miselium putih, itu penyakit apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.7099,0.3267
-"Pucuk buah duren busuk terus ada jamur putihnya, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.7236,0.3053
-"Daun durian habis dimakan sampai tinggal tangkainya, apa penyebabnya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9821,0.2899
-"Pohon duren gundul tinggal tangkai daun, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.7989,0.2791
-"Daging buah durian dimakan larva yang masuk lewat lubang di kulit, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9675,0.4065
-"Ada larva yang baru ketahuan keluar dari buah durian saat panen, itu hama apa?",identifikasi_gejala,panduan_perawatan,panduan_perawatan,0.545,0.3613
-"Kepala putik durian berubah kuning oranye, itu pertanda apa?",identifikasi_gejala,panduan_perawatan,panduan_perawatan,0.561,0.2145
-"Buah durian rontok dan rasanya hambar, apa penyebabnya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9899,0.4345
-"Duren rontok dan hambar pas musim hujan, kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9702,0.3401
-"Pohon durian saya rebah setelah akar dan batangnya sakit, apa penyebabnya?",identifikasi_gejala,panduan_umum_penyakit,panduan_umum_penyakit,0.4946,0.3906
-"Duren daunnya kuning terus gugur, lalu pohonnya rebah, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9677,0.3904
-"Daun durian ada bercak cokelat yang bagian tengahnya oranye dan tepinya kuning, itu penyakit apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9977,0.4054
-"Bercak di daun bibit duren tengahnya oranye ada pinggiran kuning, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9995,0.3012
-"Batang bibit durian berlubang kecil dan bibitnya mengering, di bawah kulitnya ada bekas gerekan, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.6834,0.3165
-"Bibit duren batangnya ada lubang kecil terus kering, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9755,0.3554
-"Daun bibit durian berlubang bekas gigitan di bagian tengah dan pinggir, hama apa yang menyebabkannya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.8687,0.3399
-"Daun duren muda bolong-bolong digigit sesuatu, itu hama apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.7511,0.3374
-"Daun durian ada bintik cokelat, mengeriting, berlubang, dan tanamannya kerdil, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9874,0.3387
-"Daun durian keriting dan berlubang, tanamannya jadi kerdil, penyebabnya apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9933,0.3019
-bibit durian saya sekarang tinggal berapa,stok_bibit,stok_bibit,stok_bibit,0.8611,0.4852
-mohon info jumlah bibit yang siap dipindahkan ke kebun,stok_bibit,stok_bibit,stok_bibit,0.956,0.5856
-apakah bibit petruk masih tersedia di pembibitan,stok_bibit,stok_bibit,stok_bibit,0.9985,0.5446
-bibit yang mati minggu lalu ada berapa,stok_bibit,stok_bibit,stok_bibit,0.9903,0.7602
-saya perlu tahu ada berapa bibit yang masih sehat,stok_bibit,stok_bibit,stok_bibit,0.9799,0.4351
-lihat persediaan bibit semua varietas,stok_bibit,stok_bibit,stok_bibit,0.9726,0.6858
-stok bibit ochee,stok_bibit,stok_bibit,stok_bibit,0.9802,0.697
-tolong tampilkan pengadaan bibit yang paling baru,stok_bibit,stok_bibit,stok_bibit,0.9644,0.4932
-bibit kani berapa pohon,stok_bibit,stok_bibit,stok_bibit,0.5143,0.5696
-jumlah bibit sitokong di nursery saya,stok_bibit,stok_bibit,stok_bibit,0.9727,0.5608
-siapa pemasok bibit saya yang terakhir,stok_bibit,stok_bibit,stok_bibit,0.9753,0.9348
-brp bibit durian yg msh hidup,stok_bibit,stok_bibit,stok_bibit,0.8535,0.5816
-bibit apa yg paling sedikit stoknya,stok_bibit,stok_bibit,stok_bibit,0.9535,0.589
-total bibit dan bibit yg mati,stok_bibit,stok_bibit,stok_bibit,0.9991,0.7985
-bagaimana perkembangan pohon durian di kebun saya,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9971,0.682
-tolong lihat kondisi terakhir pohon P-07,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9972,0.4424
-ada berapa pohon yang sudah memasuki masa berbunga,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9745,0.5167
-pohon mana saja yang kondisinya tidak baik,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9988,0.6015
-saya mau tahu tinggi dan diameter pohon terbaru,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9894,0.4677
-berapa jumlah seluruh pohon yang terdata,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9476,0.4733
-apakah pohon musang king saya tumbuh dengan baik,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9932,0.5307
-pohon saya umurnya sudah berapa bulan,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9482,0.3573
-tampilkan hasil pemantauan pohon bulan ini,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9966,0.5896
-pohon yang sedang fase vegetatif,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9941,0.5893
-pohon durian yg kondisinya jelek,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9901,0.5811
-cek tinggi pohon A-P3,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9956,0.8005
-jumlah pohon sehat vs sakit,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9907,0.8462
-monitoring pohon terkini dong,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9964,0.5509
-apa saja agenda kebun untuk hari ini,jadwal,jadwal,jadwal,0.995,1.0
-kapan saya harus memupuk lagi,jadwal,jadwal,jadwal,0.9919,1.0
-tolong tampilkan jadwal penyemprotan pekan ini,jadwal,jadwal,jadwal,0.9806,0.8433
-ada tugas yang belum selesai dari kemarin,jadwal,jadwal,jadwal,0.9847,0.8551
-jadwal pemangkasan untuk besok,jadwal,jadwal,jadwal,0.9993,0.6538
-kegiatan yang sudah dilaksanakan bulan ini,jadwal,jadwal,jadwal,0.9714,0.486
-rencana perawatan lahan minggu depan,jadwal,jadwal,jadwal,0.9948,0.537
-jadwal panen durian yang akan datang,jadwal,jadwal,jadwal,0.9513,0.6811
-pekerjaan apa yang terlambat,jadwal,jadwal,jadwal,0.9774,1.0
-kegiatan penyiraman hari ini sudah dilakukan belum,jadwal,jadwal,jadwal,0.9967,0.5578
-jdwl pupuk bsk,jadwal,jadwal,jadwal,0.9987,0.8361
-agenda minggu ini apa aja,jadwal,jadwal,jadwal,0.9523,0.5109
-ada kegiatan yg dibatalkan ga,jadwal,jadwal,jadwal,0.9904,0.9427
-apa rencana kerja hari ini,jadwal,jadwal,jadwal,0.9882,0.6459
-berapa total luas seluruh lahan saya,operasional,operasional,operasional,0.9933,0.5204
-saya ingin melihat laporan biaya bulan ini,operasional,operasional,operasional,0.9807,0.669
-hasil panen terakhir sebanyak apa,operasional,operasional,operasional,0.9689,0.7479
-barang apa saja yang hampir habis di gudang,operasional,operasional,operasional,0.997,0.9258
-pengeluaran saya untuk tenaga kerja bulan lalu,operasional,operasional,operasional,0.9912,1.0
-berapa pemasukan dari penjualan hasil panen tahun ini,operasional,operasional,operasional,0.9874,0.7162
-berapa hektar luas kebun yang saya miliki,operasional,operasional,operasional,0.9882,0.7727
-rincian pengeluaran kebun,operasional,operasional,operasional,0.9908,0.6058
-persediaan pupuk di gudang tinggal berapa,operasional,operasional,operasional,0.9779,0.7912
-berapa kilogram durian yang dipanen bulan ini,operasional,operasional,operasional,0.7055,0.6715
-pengeluaran bulan ini brp,operasional,operasional,operasional,0.9877,1.0
-stok pestisida msh cukup ga,operasional,operasional,operasional,0.9787,0.7016
-total panen sepanjang tahun ini,operasional,operasional,operasional,0.9975,0.5069
-ringkas kondisi kebun dan keuangannya,operasional,operasional,operasional,0.9027,0.4003
-berapa harga durian musang king sekarang,harga_produk,harga_produk,harga_produk,0.9996,0.9424
-tolong sebutkan harga durian termurah,harga_produk,harga_produk,harga_produk,0.9999,0.7118
-harga durian monthong per kilo,harga_produk,harga_produk,harga_produk,0.9988,0.5661
-durian dengan harga paling tinggi yang mana,harga_produk,harga_produk,harga_produk,0.9893,0.5909
-berapa harga produk yang saya jual,harga_produk,harga_produk,harga_produk,0.9959,0.7366
-bandingkan harga durian bawor dan petruk,harga_produk,harga_produk,harga_produk,0.9869,0.6383
-daftar harga semua durian,harga_produk,harga_produk,harga_produk,0.9627,0.6485
-harga durian kupas berapa,harga_produk,harga_produk,harga_produk,0.9991,0.9725
-saya mau tahu harga durian duri hitam,harga_produk,harga_produk,harga_produk,0.9966,0.7068
-berapa ya harga satu buah durian,harga_produk,harga_produk,harga_produk,0.9973,0.9282
-hrg musang king skrg,harga_produk,harga_produk,harga_produk,0.9922,0.729
-mahalnya durian ini berapa,harga_produk,harga_produk,harga_produk,0.9076,0.59
-harga durian utk booking panen,harga_produk,harga_produk,harga_produk,0.9977,0.9207
-cek harga produk di toko,harga_produk,harga_produk,harga_produk,0.9951,0.6415
-apakah durian monthong masih tersedia untuk dibeli,stok_produk,stok_produk,stok_produk,0.9979,0.533
-produk saya yang stoknya sudah habis apa saja,stok_produk,stok_produk,stok_produk,0.9884,0.6011
-berapa kilogram stok durian musang king saya,stok_produk,stok_produk,stok_produk,0.9845,0.8107
-tolong tampilkan semua produk yang saya jual,stok_produk,stok_produk,stok_produk,0.9417,0.5991
-ada durian yang bisa dipesan lebih dulu,stok_produk,stok_produk,stok_produk,0.815,0.5799
-produk mana yang paling sedikit stoknya,stok_produk,stok_produk,stok_produk,0.9921,0.5786
-apakah masih ada stok durian bawor,stok_produk,stok_produk,stok_produk,0.9991,0.6466
-jumlah seluruh produk di toko saya,stok_produk,stok_produk,stok_produk,0.9719,0.5491
-durian apa yang sedang ready,stok_produk,stok_produk,stok_produk,0.9411,0.5379
-produk booking panen yang aktif,stok_produk,stok_produk,stok_produk,0.997,0.8624
-stok duren skrg ada ga,stok_produk,stok_produk,stok_produk,0.9896,0.3433
-brp produk yg kosong,stok_produk,stok_produk,stok_produk,0.9789,0.5816
-cek ketersediaan durian petruk,stok_produk,stok_produk,stok_produk,0.9701,0.5861
+Apakah varietas durian perlu disesuaikan dengan agroklimat lokasi tanam?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8981,0.3108
+Varietas durian apa yang cocok dengan kondisi lahan di daerah saya?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.7386,0.3481
+Duren varietas apa yang pas ditanam di dataran rendah?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9382,0.4126
+Apa yang dimaksud dengan durian genjah dan bagaimana ciri varietas Lai Mahakam?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9979,0.4605
+Ada varietas durian yang pohonnya semi perdu dan cepat berbuah?,cara_memilih_bibit,status_pertumbuhan,status_pertumbuhan,0.3387,0.2831
+Apa keistimewaan duren Lai Mahakam?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.9734,0.4335
+Apakah ada jenis durian lain yang belum terdaftar di Kementerian Pertanian?,cara_memilih_bibit,out_of_domain,out_of_domain,0.3639,0.5952
+Duren kampung yang nggak ada di daftar resmi itu masih boleh ditanam nggak?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8985,0.3465
+Mengapa durian yang langsung ditanam dari biji kurang dianjurkan?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.3414,0.4518
+Tanam durian dari biji aja kenapa hasilnya bisa beda dari pohon induknya?,cara_memilih_bibit,status_pertumbuhan,status_pertumbuhan,0.6262,0.342
+Duren dari biji itu lama berbuahnya nggak?,cara_memilih_bibit,panduan_perawatan,panduan_perawatan,0.657,0.317
+Berapa tinggi minimal bibit durian bersertifikat yang boleh disalurkan?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9897,0.3704
+Bibit durian baru boleh dijual kalau sudah setinggi apa dari tempat sambungannya?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9967,0.3952
+Bibit duren yang sudah layak dijual itu tingginya minimal berapa?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9894,0.5057
+Pada umur berapa batang bawah durian siap disambung pucuk atau diokulasi?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9941,0.4552
+Biji durian disemai berapa bulan dulu sebelum disambung?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.8679,0.4044
+Batang bawah duren umur segimana baru bisa diokulasi?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9969,0.3838
+Dari pohon seperti apa batang atas atau entres durian sebaiknya diambil?,cara_memilih_bibit,status_pertumbuhan,status_pertumbuhan,0.5187,0.3257
+Entres durian untuk disambung itu harus dari pohon induk yang bagaimana?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.6919,0.3624
+Mata tunas duren buat okulasi sebaiknya diambil dari pohon yang gimana?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.7879,0.3277
+Bagaimana ciri pohon induk yang baik sebagai sumber entres durian?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.9617,0.6787
+Pohon induk durian untuk ambil entres itu harus yang seperti apa?,cara_memilih_bibit,cara_memilih_bibit,cara_memilih_bibit,0.6682,0.5007
+Buah durian mengkal itu maksudnya bagaimana?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.9595,0.5678
+Apa penyebab dan cara mencegah buah durian mengkal?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9732,0.4386
+Apa itu ulat daun Marumba dyras pada durian?,panduan_umum_penyakit,identifikasi_gejala,identifikasi_gejala,0.9835,0.265
+Bagaimana pengendalian ulat daun pada durian secara biologi?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.735,0.3079
+Apa itu penggerek buah Tirathaba ruptilinea pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9982,0.6071
+Bisakah semut rang-rang membantu mengendalikan penggerek buah durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9972,0.5931
+Cara ngendaliin ulat Tirathaba di duren gimana?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.5224,0.5116
+"Bagaimana pengendalian kutu putih (Pseudococcus sp.) secara fisik, biologi, dan kimia?",panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9357,0.3975
+Apakah kehadiran semut dan jelaga hitam ada hubungannya dengan kutu putih pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.6608,0.5106
+Bagaimana pengendalian fisik dan biologi terhadap kutu putih pada durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9859,0.4073
+Kutu putih di durian bisa disemprot pakai deterjen nggak?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9332,0.4547
+Musuh alami kutu putih di kebun duren itu apa ya?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9718,0.6279
+Bagaimana cara mengelola kanker batang pada durian yang disebabkan Phytophthora palmivora?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9995,0.4272
+Kulit batang durian yang sakit dikerok bentuknya gimana lalu diolesi apa?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.5001,0.2997
+Trichoderma buat duren itu ditaburkan kapan?,panduan_umum_penyakit,panduan_perawatan,panduan_perawatan,0.9955,0.2845
+Apa penyebab antraknosa pada bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.6341,0.5139
+Antraknosa di durian itu penyakit apa sebenarnya?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.4383,0.3092
+Penyakit antraknosa di duren muda itu gara-gara jamur apa?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.4844,0.673
+Apa itu kutu loncat Allocaridara pada bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9116,0.6334
+Hama apa yang paling banyak menyerang bibit durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9636,0.5358
+Kutu loncat di bibit duren itu kapan paling banyak?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.6994,0.4948
+Musuh alami apa saja yang dapat mengendalikan penggerek buah durian?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.998,0.564
+Buah durian busuk karena penggerek itu sebaiknya diapakan?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.9569,0.3813
+Bagaimana pengendalian busuk akar durian melalui drainase dan pemilihan batang bawah?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.8209,0.5508
+Duren yang akarnya busuk itu sebaiknya dicabut atau dirawat?,panduan_umum_penyakit,panduan_umum_penyakit,panduan_umum_penyakit,0.7014,0.4568
+Apa saja model pengairan untuk kebun durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.4917,0.4634
+Penyiraman kebun durian bisa pakai sprinkler atau tetes?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8609,0.2941
+"Nyiram duren enaknya pakai cara apa, manual atau pakai sprinkler?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9852,0.2547
+Apa fungsi tanaman pendahulu bagi durian muda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9928,0.3138
+"Pisang itu ditanam dulu sebelum durian, untuk apa?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.965,0.2649
+Duren muda perlu ditanami pisang dulu nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9965,0.3009
+Tanaman apa saja yang dapat ditumpangsarikan di kebun durian muda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9715,0.3639
+Penutup tanah yang cocok untuk kebun durian apa saja?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9639,0.4829
+Di sela-sela duren muda boleh ditanami jagung atau kacang nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9444,0.2502
+Bagaimana cara memangkas pohon durian dewasa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9761,0.4344
+"Pohon durian yang sudah besar dipangkas supaya sinar matahari masuk, caranya bagaimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8292,0.2975
+"Duren udah gede daunnya rimbun banget, mangkasnya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9831,0.3472
+Apa manfaat pemberian mulsa pada kebun durian saat kemarau?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9061,0.3087
+Mulsa untuk durian bisa pakai jerami atau sekam?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9593,0.3437
+"Biar tanah duren nggak kering pas kemarau, dimulsa pakai apa?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9986,0.2618
+Bagaimana pemupukan durian pada tahun pertama dan kedua?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.81,0.3836
+Durian umur setahun dua tahun dikasih pupuk apa dan kapan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7108,0.4038
+"Duren yang masih muda, di tahun pertama dan kedua, dipupuk kompos kapan?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8603,0.3822
+Kapan pupuk NPK mulai diberikan pada tanaman durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9766,0.463
+"Durian tahun ketiga dipupuk NPK bersama kompos dan kapur dolomit, caranya bagaimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7788,0.3067
+Apa yang dimaksud dengan produksi durian in-off season?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8902,0.5166
+Bagaimana cara membuat durian berbuah di luar musim?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9973,0.2744
+"Duren bisa dibuat berbuah di luar musim nggak, caranya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9973,0.3608
+Bagaimana mempercepat tanaman durian memasuki fase generatif?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8207,0.4509
+Naungan dan penyinaran pada durian muda diatur bagaimana?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9901,0.4094
+Bagaimana pengaturan pemupukan untuk inisiasi pembungaan durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9839,0.5
+Pupuk apa yang diberikan sebelum durian berbunga?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9726,0.442
+Pemupukan P-1 dan P-2 pada duren itu maksudnya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9529,0.2864
+Bagaimana mengatur blok tanam durian agar waktu masak buahnya berbeda-beda dalam satu kebun?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9986,0.2935
+"Biar panen duren di kebun nggak barengan, blok tanamnya diatur gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9979,0.3613
+Bagaimana pengaruh ketinggian tempat terhadap waktu panen durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9987,0.4609
+Waktu panen durian di tiap wilayah dan ketinggian itu sama atau beda?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9934,0.4016
+Apa fungsi zat pengatur tumbuh (ZPT) pada pembungaan durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8244,0.2407
+Apa risiko memakai ZPT berlebihan pada durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9172,0.3087
+Pakai ZPT buat duren itu syaratnya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.989,0.2838
+Bagaimana cara memelihara bunga durian agar tidak gugur?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7536,0.3544
+Apa yang perlu dilakukan untuk menjaga bunga durian dari serangan hama?,panduan_perawatan,panduan_umum_penyakit,panduan_umum_penyakit,0.6648,0.5286
+Bagaimana penetapan dosis pemupukan P-3 pada durian berdasarkan lingkar batang?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9729,0.4037
+Pupuk P-3 buat duren dosisnya ditentuin dari apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9989,0.2948
+Bagaimana menentukan waktu panen durian sesuai tujuan pasar?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9974,0.3917
+Buah durian yang layak dipanen cirinya apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.7094,0.3658
+Bagaimana persiapan lubang tanam durian pada sistem surjan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9973,0.4267
+"Duren di rawa ditanam rapat nggak, lubang tanamnya gimana?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9994,0.3768
+Bagaimana tahapan menanam benih durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9854,0.4102
+Bibit durian di rawa perlu ditopang ajir dan diberi naungan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8665,0.3384
+Jenis pupuk apa yang dibutuhkan tanaman durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9996,0.4346
+Pupuk makro dan mikro untuk durian itu apa saja?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.6981,0.5032
+Duren perlu analisa tanah dulu sebelum dipupuk nggak?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9979,0.4391
+Apa manfaat pembumbunan bagi akar dan tanah pada durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9065,0.2856
+Bagaimana pengairan durian menurut fase pertumbuhan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.6996,0.4623
+"Menyiram durian lewat drip irigasi atau sprinkler, bagaimana tahapannya?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9228,0.3322
+Pada jenis durian apa penyerbukan buatan diperlukan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9889,0.4386
+Bagaimana tahapan penyerbukan buatan pada durian memakai serbuk sari?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9964,0.4243
+Bagaimana perawatan bunga dan bakal buah durian dari gangguan hama dan penyakit?,panduan_perawatan,panduan_umum_penyakit,panduan_umum_penyakit,0.8672,0.5717
+"Berapa pilihan jarak tanam durian untuk lahan kering, lahan miring, dan lahan basah?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9849,0.4391
+Jarak tanam durian yang biasa dipakai di kebun itu berapa meter?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9905,0.6296
+"Duren ditanam rapat atau jarang, mana yang dianjurkan buku lapang?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9892,0.3621
+Apa yang dimaksud dengan sistem Ultra High Density Plantation pada budidaya durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8547,0.4513
+Triple Trees Planting itu cara tanam durian yang seperti apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9773,0.3904
+Tanam duren tiga pohon dalam satu rumpun itu gimana polanya?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.941,0.4085
+Apa fungsi lubang biopori di dasar lubang tanam durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9962,0.3545
+Lubang biopori itu perlu dibuat nggak waktu nanam durian di lahan rawa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9998,0.3729
+Apa perlakuan khusus bila benih durian terpaksa ditanam di luar musim hujan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.8903,0.3038
+"Nanam duren pas musim kemarau, nyiramnya gimana biar nggak mati?",panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9864,0.446
+Bagaimana cara membentuk cabang durian ke arah luar dengan kawat pada sistem Triple Trees Planting?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9907,0.4179
+Cabang duren dililit kawat itu buat apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9899,0.472
+Bagaimana rekomendasi pemupukan durian produktif melalui fertigasi pada setiap stadia pertumbuhan?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9468,0.2818
+Pupuk lewat air siraman buat duren yang lagi berbuah itu aturannya gimana?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.998,0.3251
+Bagaimana cara menyiangi gulma pada tanaman durian muda dan tanaman dewasa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9963,0.5341
+Boleh nggak pakai herbisida buat bersihin rumput di kebun durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9291,0.2485
+Rumput di bawah pohon duren dewasa enaknya dibabat pakai apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9623,0.2465
+Apa yang dimaksud pola pemangkasan satu-nol-satu pada tanaman durian?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9947,0.2606
+Pucuk batang bibit durian dipangkas setinggi apa dari tunas?,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.8528,0.3013
+Bekas pangkasan duren sebaiknya ditutup pakai apa?,panduan_perawatan,panduan_perawatan,panduan_perawatan,0.9983,0.4244
+"Pucuk durian pertumbuhannya terhambat dan bunga atau buah mudanya rontok, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9731,0.2491
+"Duren pucuknya nggak tumbuh bagus, bunga sama buah mudanya rontok, kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9183,0.2853
+"Ujung buah durian membusuk dan keluar miselium putih, itu penyakit apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.6637,0.3353
+"Pucuk buah duren busuk terus ada jamur putihnya, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.6277,0.3155
+"Daun durian habis dimakan sampai tinggal tangkainya, apa penyebabnya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9098,0.2853
+"Pohon duren gundul tinggal tangkai daun, kenapa ya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9343,0.2947
+"Daging buah durian dimakan larva yang masuk lewat lubang di kulit, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9616,0.4297
+"Ada larva yang baru ketahuan keluar dari buah durian saat panen, itu hama apa?",identifikasi_gejala,out_of_domain,panduan_perawatan,0.2667,0.3788
+"Kepala putik durian berubah kuning oranye, itu pertanda apa?",identifikasi_gejala,out_of_domain,out_of_domain,0.5782,0.2382
+"Buah durian rontok dan rasanya hambar, apa penyebabnya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9888,0.4299
+"Duren rontok dan hambar pas musim hujan, kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9561,0.3377
+"Pohon durian saya rebah setelah akar dan batangnya sakit, apa penyebabnya?",identifikasi_gejala,panduan_umum_penyakit,panduan_umum_penyakit,0.7035,0.4747
+"Duren daunnya kuning terus gugur, lalu pohonnya rebah, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9881,0.3916
+"Daun durian ada bercak cokelat yang bagian tengahnya oranye dan tepinya kuning, itu penyakit apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.995,0.4148
+"Bercak di daun bibit duren tengahnya oranye ada pinggiran kuning, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9936,0.271
+"Batang bibit durian berlubang kecil dan bibitnya mengering, di bawah kulitnya ada bekas gerekan, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.561,0.3074
+"Bibit duren batangnya ada lubang kecil terus kering, itu kenapa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9672,0.3615
+"Daun bibit durian berlubang bekas gigitan di bagian tengah dan pinggir, hama apa yang menyebabkannya?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.7169,0.3207
+"Daun duren muda bolong-bolong digigit sesuatu, itu hama apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.5233,0.3377
+"Daun durian ada bintik cokelat, mengeriting, berlubang, dan tanamannya kerdil, hama apa itu?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.958,0.345
+"Daun durian keriting dan berlubang, tanamannya jadi kerdil, penyebabnya apa?",identifikasi_gejala,identifikasi_gejala,identifikasi_gejala,0.9708,0.301
+bibit durian saya sekarang tinggal berapa,stok_bibit,stok_bibit,stok_bibit,0.9287,0.4867
+mohon info jumlah bibit yang siap dipindahkan ke kebun,stok_bibit,stok_bibit,stok_bibit,0.9524,0.5663
+apakah bibit petruk masih tersedia di pembibitan,stok_bibit,stok_bibit,stok_bibit,0.9975,0.5366
+bibit yang mati minggu lalu ada berapa,stok_bibit,stok_bibit,stok_bibit,0.9863,0.7205
+saya perlu tahu ada berapa bibit yang masih sehat,stok_bibit,stok_bibit,stok_bibit,0.9917,0.4478
+lihat persediaan bibit semua varietas,stok_bibit,stok_bibit,stok_bibit,0.985,0.6863
+stok bibit ochee,stok_bibit,stok_bibit,stok_bibit,0.9844,0.6889
+tolong tampilkan pengadaan bibit yang paling baru,stok_bibit,stok_bibit,stok_bibit,0.9573,0.4938
+bibit kani berapa pohon,stok_bibit,status_pertumbuhan,status_pertumbuhan,0.4977,0.5674
+jumlah bibit sitokong di nursery saya,stok_bibit,stok_bibit,stok_bibit,0.9815,0.5535
+siapa pemasok bibit saya yang terakhir,stok_bibit,stok_bibit,stok_bibit,0.9814,0.933
+brp bibit durian yg msh hidup,stok_bibit,stok_bibit,stok_bibit,0.9465,0.5748
+bibit apa yg paling sedikit stoknya,stok_bibit,stok_bibit,stok_bibit,0.9332,0.5544
+total bibit dan bibit yg mati,stok_bibit,stok_bibit,stok_bibit,0.9968,0.8191
+bagaimana perkembangan pohon durian di kebun saya,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9972,0.6855
+tolong lihat kondisi terakhir pohon P-07,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9974,0.4412
+ada berapa pohon yang sudah memasuki masa berbunga,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9705,0.5234
+pohon mana saja yang kondisinya tidak baik,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9988,0.5967
+saya mau tahu tinggi dan diameter pohon terbaru,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.982,0.4932
+berapa jumlah seluruh pohon yang terdata,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9438,0.4654
+apakah pohon musang king saya tumbuh dengan baik,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9935,0.5436
+pohon saya umurnya sudah berapa bulan,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9613,0.3568
+tampilkan hasil pemantauan pohon bulan ini,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.996,0.5872
+pohon yang sedang fase vegetatif,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9958,0.5896
+pohon durian yg kondisinya jelek,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.992,0.6023
+cek tinggi pohon A-P3,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9964,0.7967
+jumlah pohon sehat vs sakit,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9902,0.8525
+monitoring pohon terkini dong,status_pertumbuhan,status_pertumbuhan,status_pertumbuhan,0.9962,0.5485
+apa saja agenda kebun untuk hari ini,jadwal,jadwal,jadwal,0.9957,1.0
+kapan saya harus memupuk lagi,jadwal,jadwal,jadwal,0.9886,1.0
+tolong tampilkan jadwal penyemprotan pekan ini,jadwal,jadwal,jadwal,0.9839,0.8456
+ada tugas yang belum selesai dari kemarin,jadwal,jadwal,jadwal,0.9878,0.8569
+jadwal pemangkasan untuk besok,jadwal,jadwal,jadwal,0.9995,0.6531
+kegiatan yang sudah dilaksanakan bulan ini,jadwal,jadwal,jadwal,0.9773,0.4857
+rencana perawatan lahan minggu depan,jadwal,jadwal,jadwal,0.9955,0.5327
+jadwal panen durian yang akan datang,jadwal,jadwal,jadwal,0.9552,0.7001
+pekerjaan apa yang terlambat,jadwal,jadwal,jadwal,0.9741,1.0
+kegiatan penyiraman hari ini sudah dilakukan belum,jadwal,jadwal,jadwal,0.9979,0.5658
+jdwl pupuk bsk,jadwal,jadwal,jadwal,0.999,0.8347
+agenda minggu ini apa aja,jadwal,jadwal,jadwal,0.9662,0.519
+ada kegiatan yg dibatalkan ga,jadwal,jadwal,jadwal,0.9922,0.949
+apa rencana kerja hari ini,jadwal,jadwal,jadwal,0.9898,0.6476
+berapa total luas seluruh lahan saya,operasional,operasional,operasional,0.9946,0.5204
+saya ingin melihat laporan biaya bulan ini,operasional,operasional,operasional,0.9845,0.6725
+hasil panen terakhir sebanyak apa,operasional,operasional,operasional,0.972,0.7539
+barang apa saja yang hampir habis di gudang,operasional,operasional,operasional,0.9975,0.925
+pengeluaran saya untuk tenaga kerja bulan lalu,operasional,operasional,operasional,0.9929,1.0
+berapa pemasukan dari penjualan hasil panen tahun ini,operasional,operasional,operasional,0.9898,0.7185
+berapa hektar luas kebun yang saya miliki,operasional,operasional,operasional,0.9901,0.7717
+rincian pengeluaran kebun,operasional,operasional,operasional,0.9915,0.5991
+persediaan pupuk di gudang tinggal berapa,operasional,operasional,operasional,0.9782,0.7893
+berapa kilogram durian yang dipanen bulan ini,operasional,operasional,operasional,0.7087,0.6702
+pengeluaran bulan ini brp,operasional,operasional,operasional,0.9904,1.0
+stok pestisida msh cukup ga,operasional,operasional,operasional,0.9816,0.7068
+total panen sepanjang tahun ini,operasional,operasional,operasional,0.998,0.5088
+ringkas kondisi kebun dan keuangannya,operasional,operasional,operasional,0.8911,0.3961
+berapa harga durian musang king sekarang,harga_produk,harga_produk,harga_produk,0.9996,0.9422
+tolong sebutkan harga durian termurah,harga_produk,harga_produk,harga_produk,0.9999,0.7258
+harga durian monthong per kilo,harga_produk,harga_produk,harga_produk,0.9994,0.5705
+durian dengan harga paling tinggi yang mana,harga_produk,harga_produk,harga_produk,0.9915,0.5937
+berapa harga produk yang saya jual,harga_produk,harga_produk,harga_produk,0.9894,0.7334
+bandingkan harga durian bawor dan petruk,harga_produk,harga_produk,harga_produk,0.9889,0.638
+daftar harga semua durian,harga_produk,harga_produk,harga_produk,0.9763,0.6461
+harga durian kupas berapa,harga_produk,harga_produk,harga_produk,0.999,0.9739
+saya mau tahu harga durian duri hitam,harga_produk,harga_produk,harga_produk,0.9976,0.7164
+berapa ya harga satu buah durian,harga_produk,harga_produk,harga_produk,0.9968,0.9254
+hrg musang king skrg,harga_produk,harga_produk,harga_produk,0.9905,0.7301
+mahalnya durian ini berapa,harga_produk,harga_produk,harga_produk,0.9082,0.5898
+harga durian utk booking panen,harga_produk,harga_produk,harga_produk,0.9981,0.9211
+cek harga produk di toko,harga_produk,harga_produk,harga_produk,0.9902,0.6439
+apakah durian monthong masih tersedia untuk dibeli,stok_produk,stok_produk,stok_produk,0.9979,0.5369
+produk saya yang stoknya sudah habis apa saja,stok_produk,stok_produk,stok_produk,0.9888,0.6021
+berapa kilogram stok durian musang king saya,stok_produk,stok_produk,stok_produk,0.9845,0.8138
+tolong tampilkan semua produk yang saya jual,stok_produk,stok_produk,stok_produk,0.9396,0.5981
+ada durian yang bisa dipesan lebih dulu,stok_produk,stok_produk,stok_produk,0.8498,0.606
+produk mana yang paling sedikit stoknya,stok_produk,stok_produk,stok_produk,0.9929,0.5727
+apakah masih ada stok durian bawor,stok_produk,stok_produk,stok_produk,0.9991,0.6522
+jumlah seluruh produk di toko saya,stok_produk,stok_produk,stok_produk,0.9721,0.5513
+durian apa yang sedang ready,stok_produk,stok_produk,stok_produk,0.9386,0.5359
+produk booking panen yang aktif,stok_produk,stok_produk,stok_produk,0.9971,0.8634
+stok duren skrg ada ga,stok_produk,stok_produk,stok_produk,0.9943,0.3555
+brp produk yg kosong,stok_produk,stok_produk,stok_produk,0.9789,0.584
+cek ketersediaan durian petruk,stok_produk,stok_produk,stok_produk,0.9725,0.5879
 lihat produk toko,stok_produk,stok_produk,stok_produk,0.9892,1.0
-siapa yang menciptakan bola lampu,out_of_domain,out_of_domain,out_of_domain,0.9904,0.1709
-bagaimana prakiraan cuaca untuk akhir pekan,out_of_domain,out_of_domain,out_of_domain,0.9397,0.3695
-tolong carikan resep sup ayam,out_of_domain,out_of_domain,out_of_domain,0.9943,0.0
-berapa harga tiket kereta ke bandung,out_of_domain,out_of_domain,out_of_domain,0.995,0.3274
-terima kasih banyak ya,out_of_domain,out_of_domain,out_of_domain,0.8859,0.3286
-siapa nama kamu,out_of_domain,out_of_domain,out_of_domain,0.9878,0.2519
-bagaimana cara menanam kangkung,out_of_domain,out_of_domain,out_of_domain,0.9682,0.3775
-harga cabai rawit hari ini,out_of_domain,out_of_domain,out_of_domain,0.9927,0.139
-film apa yang bagus ditonton malam ini,out_of_domain,out_of_domain,out_of_domain,0.9919,0.1529
-cara memperbaiki laptop yang mati total,out_of_domain,out_of_domain,out_of_domain,0.8915,0.2097
-berapa hasil dari 45 ditambah 78,out_of_domain,out_of_domain,out_of_domain,0.9867,0.5837
-hasil pertandingan semalam bagaimana,out_of_domain,out_of_domain,out_of_domain,0.9906,0.1461
-cara agar tidur nyenyak,out_of_domain,out_of_domain,out_of_domain,0.9929,0.049
-apa itu internet of things,out_of_domain,out_of_domain,out_of_domain,0.9863,0.0
-harga emas antam hari ini,out_of_domain,out_of_domain,out_of_domain,0.985,0.2139
-pupuk terbaik untuk tanaman jeruk,out_of_domain,out_of_domain,out_of_domain,0.9666,0.2888
-hama pada tanaman padi apa saja,out_of_domain,out_of_domain,out_of_domain,0.994,0.1691
-rekomendasi tempat wisata di lombok,out_of_domain,out_of_domain,out_of_domain,0.987,0.1063
-bagaimana cara mengganti kata sandi akun,out_of_domain,out_of_domain,out_of_domain,0.9899,0.1856
-bagaimana cara membayar pesanan saya,out_of_domain,out_of_domain,out_of_domain,0.9744,0.2113
-siapa pemain terbaik dunia sekarang,out_of_domain,out_of_domain,out_of_domain,0.988,0.2108
-apa arti kata ambigu,out_of_domain,out_of_domain,out_of_domain,0.9805,0.1589
-kamu bisa bahasa inggris,out_of_domain,out_of_domain,out_of_domain,0.9834,0.0
-jadwal pertandingan liga indonesia,out_of_domain,out_of_domain,out_of_domain,0.9832,0.1369
-cara menanam bunga matahari,out_of_domain,out_of_domain,out_of_domain,0.9558,0.2543
-obat flu yang manjur apa,out_of_domain,out_of_domain,out_of_domain,0.9854,0.0702
-harga sepeda motor bekas,out_of_domain,out_of_domain,out_of_domain,0.84,0.239
-hai,out_of_domain,out_of_domain,out_of_domain,0.9811,0.0
-ok makasih,out_of_domain,out_of_domain,out_of_domain,0.9873,0.0
-apa itu bitcoin,out_of_domain,out_of_domain,out_of_domain,0.9742,0.0
-sapi perah makan apa,out_of_domain,out_of_domain,out_of_domain,0.9913,0.2884
-cara budidaya ikan gurame,out_of_domain,out_of_domain,out_of_domain,0.9924,0.1085
-berita hari ini,out_of_domain,out_of_domain,out_of_domain,0.915,0.2597
-kapan lebaran tahun ini,out_of_domain,out_of_domain,out_of_domain,0.4589,0.3784
-lagu apa yang sedang viral,out_of_domain,out_of_domain,out_of_domain,0.9351,0.3031
-bagaimana cara kerja mesin diesel,out_of_domain,out_of_domain,out_of_domain,0.9861,0.1859
-tolong jelaskan sejarah candi borobudur,out_of_domain,out_of_domain,out_of_domain,0.9797,0.2597
-bagaimana cara menanam anggur di rumah,out_of_domain,out_of_domain,out_of_domain,0.955,0.4069
-harga pupuk urea subsidi,out_of_domain,harga_produk,harga_produk,0.5539,0.5219
-bagaimana cara memasak rendang,out_of_domain,out_of_domain,out_of_domain,0.9601,0.3206
+siapa yang menciptakan bola lampu,out_of_domain,out_of_domain,out_of_domain,0.9906,0.1737
+bagaimana prakiraan cuaca untuk akhir pekan,out_of_domain,out_of_domain,out_of_domain,0.9345,0.3724
+tolong carikan resep sup ayam,out_of_domain,out_of_domain,out_of_domain,0.9939,0.0
+berapa harga tiket kereta ke bandung,out_of_domain,out_of_domain,out_of_domain,0.9934,0.3288
+terima kasih banyak ya,out_of_domain,out_of_domain,out_of_domain,0.6671,0.3127
+siapa nama kamu,out_of_domain,out_of_domain,out_of_domain,0.9879,0.2723
+bagaimana cara menanam kangkung,out_of_domain,out_of_domain,out_of_domain,0.9128,0.401
+harga cabai rawit hari ini,out_of_domain,out_of_domain,out_of_domain,0.9916,0.1441
+film apa yang bagus ditonton malam ini,out_of_domain,out_of_domain,out_of_domain,0.9929,0.1638
+cara memperbaiki laptop yang mati total,out_of_domain,out_of_domain,out_of_domain,0.8866,0.2035
+berapa hasil dari 45 ditambah 78,out_of_domain,out_of_domain,out_of_domain,0.9882,0.5803
+hasil pertandingan semalam bagaimana,out_of_domain,out_of_domain,out_of_domain,0.9867,0.1567
+cara agar tidur nyenyak,out_of_domain,out_of_domain,out_of_domain,0.9925,0.0527
+apa itu internet of things,out_of_domain,out_of_domain,out_of_domain,0.9855,0.0
+harga emas antam hari ini,out_of_domain,out_of_domain,out_of_domain,0.9753,0.2159
+pupuk terbaik untuk tanaman jeruk,out_of_domain,out_of_domain,out_of_domain,0.9849,0.3259
+hama pada tanaman padi apa saja,out_of_domain,out_of_domain,out_of_domain,0.9902,0.1591
+rekomendasi tempat wisata di lombok,out_of_domain,out_of_domain,out_of_domain,0.9878,0.1386
+bagaimana cara mengganti kata sandi akun,out_of_domain,out_of_domain,out_of_domain,0.9835,0.1769
+bagaimana cara membayar pesanan saya,out_of_domain,out_of_domain,out_of_domain,0.9535,0.2137
+siapa pemain terbaik dunia sekarang,out_of_domain,out_of_domain,out_of_domain,0.9885,0.201
+apa arti kata ambigu,out_of_domain,out_of_domain,out_of_domain,0.9751,0.22
+kamu bisa bahasa inggris,out_of_domain,out_of_domain,out_of_domain,0.9819,0.0
+jadwal pertandingan liga indonesia,out_of_domain,out_of_domain,out_of_domain,0.9777,0.1369
+cara menanam bunga matahari,out_of_domain,out_of_domain,out_of_domain,0.7208,0.2757
+obat flu yang manjur apa,out_of_domain,out_of_domain,out_of_domain,0.9849,0.0809
+harga sepeda motor bekas,out_of_domain,out_of_domain,out_of_domain,0.8555,0.2419
+hai,out_of_domain,out_of_domain,out_of_domain,0.9788,0.0
+ok makasih,out_of_domain,out_of_domain,out_of_domain,0.9878,0.0
+apa itu bitcoin,out_of_domain,out_of_domain,out_of_domain,0.9675,0.0
+sapi perah makan apa,out_of_domain,out_of_domain,out_of_domain,0.9909,0.3132
+cara budidaya ikan gurame,out_of_domain,out_of_domain,out_of_domain,0.9921,0.1096
+berita hari ini,out_of_domain,out_of_domain,out_of_domain,0.9119,0.2632
+kapan lebaran tahun ini,out_of_domain,out_of_domain,out_of_domain,0.5213,0.3889
+lagu apa yang sedang viral,out_of_domain,out_of_domain,out_of_domain,0.9405,0.2988
+bagaimana cara kerja mesin diesel,out_of_domain,out_of_domain,out_of_domain,0.9823,0.1774
+tolong jelaskan sejarah candi borobudur,out_of_domain,out_of_domain,out_of_domain,0.9446,0.248
+bagaimana cara menanam anggur di rumah,out_of_domain,out_of_domain,out_of_domain,0.8413,0.4335
+harga pupuk urea subsidi,out_of_domain,out_of_domain,out_of_domain,0.5342,0.5216
+bagaimana cara memasak rendang,out_of_domain,out_of_domain,out_of_domain,0.9166,0.3076

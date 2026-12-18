@@ -1,0 +1,20 @@
+teks_pertanyaan,intent,topik_kb,prediksi,probabilitas
+Bibit musang king asli bisa dilihat dari mana?,cara_memilih_bibit,keaslian varietas dan pemalsuan benih,stok_bibit,0.83
+Daun bibit yang sehat warnanya bagaimana?,cara_memilih_bibit,ciri bibit bermutu,identifikasi_gejala,0.8097
+Kapan waktu pemupukan setelah panen selesai?,panduan_perawatan,pemupukan pemulihan setelah panen,jadwal,0.9261
+Kapan harus berhenti menyemprot pestisida sebelum panen?,panduan_umum_penyakit,penggunaan pestisida,jadwal,0.9944
+Apa itu PHT dalam budidaya durian?,panduan_umum_penyakit,pengendalian hama terpadu,panduan_perawatan,0.5487
+"Tupai dan kelelawar makan buah durian, bagaimana mengusirnya?",panduan_umum_penyakit,hama vertebrata,panduan_perawatan,0.5201
+Trichoderma itu apa dan gunanya untuk durian?,panduan_umum_penyakit,agens hayati,panduan_perawatan,0.5839
+Bubur bordo boleh dipakai di durian atau tidak?,panduan_umum_penyakit,fungisida,panduan_perawatan,0.4702
+Alga hijau di daun durian itu perlu diobati atau tidak?,panduan_umum_penyakit,alga Cephaleuros,identifikasi_gejala,0.3177
+"Akar bibit menghitam dan pucuk coklat lunak, penyakit apa?",identifikasi_gejala,mati pucuk bibit,panduan_umum_penyakit,0.4565
+"Daun bibit saya bolong-bolong dan ada belalang, itu hama apa?",identifikasi_gejala,belalang pada bibit,panduan_umum_penyakit,0.6664
+"Pucuk bibit durian mati dan bibitnya layu, itu karena apa?",identifikasi_gejala,mati pucuk dan layu bibit,panduan_umum_penyakit,0.8779
+durian bawor sekarang dijual berapa,harga_produk,,stok_produk,0.8401
+ada berapa pohon durian yang saya tanam di lahan,operasional,,status_pertumbuhan,0.9419
+laporan panen minggu lalu,operasional,,jadwal,0.5568
+tomat saya busuk di ujung buahnya kenapa,out_of_domain,,identifikasi_gejala,0.9346
+bagaimana membuat es krim dari buah durian,out_of_domain,,panduan_perawatan,0.8971
+kandungan gizi buah durian apa saja,out_of_domain,,panduan_perawatan,0.8455
+kamu itu dikembangkan oleh siapa dan untuk apa,out_of_domain,,status_pertumbuhan,0.8799

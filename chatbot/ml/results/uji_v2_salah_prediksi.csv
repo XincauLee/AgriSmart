@@ -1,5 +1,9 @@
 teks_pertanyaan,aktual,prediksi_akhir,prediksi_model,probabilitas,kemiripan
-ranting durian saya mengering padahal rajin disiram,identifikasi_gejala,panduan_perawatan,panduan_perawatan,0.4625,0.3233
-cara merawat bibit durian setelah dipindah ke lahan,panduan_perawatan,cara_memilih_bibit,cara_memilih_bibit,0.4453,0.4731
-tips wawancara kerja,out_of_domain,jadwal,jadwal,0.5349,0.2859
-berapa jarak bumi ke bulan,out_of_domain,operasional,operasional,0.527,0.4502
+kenapa daun durian saya berbintik kuning,identifikasi_gejala,out_of_domain,out_of_domain,0.5734,0.4962
+ranting durian saya mengering padahal rajin disiram,identifikasi_gejala,panduan_perawatan,panduan_perawatan,0.5201,0.3295
+pestisida alami apa yang bisa dipakai untuk kebun durian,panduan_umum_penyakit,operasional,operasional,0.5204,0.3295
+bagaimana mengatasi hama ulat pada daun durian,panduan_umum_penyakit,out_of_domain,out_of_domain,0.7226,0.2409
+cara merawat bibit durian setelah dipindah ke lahan,panduan_perawatan,stok_bibit,stok_bibit,0.5739,0.4259
+bagaimana cara berhenti merokok,out_of_domain,panduan_perawatan,panduan_perawatan,0.5055,0.4427
+tips wawancara kerja,out_of_domain,jadwal,jadwal,0.5465,0.291
+berapa jarak bumi ke bulan,out_of_domain,operasional,operasional,0.4538,0.4138

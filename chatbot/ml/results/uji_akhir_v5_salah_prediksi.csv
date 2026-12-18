@@ -1,0 +1,9 @@
+teks_pertanyaan,intent,prediksi,probabilitas
+umur bibit yang ideal untuk dipindah ke lahan berapa bulan?,cara_memilih_bibit,stok_bibit,0.4147
+kapan sebaiknya bibit disiram?,panduan_perawatan,out_of_domain,0.2662
+apa yang harus dilakukan setelah bibit sampai di kebun?,panduan_perawatan,cara_memilih_bibit,0.5618
+berapa dalam lubang yang disiapkan untuk satu bibit?,panduan_perawatan,stok_bibit,0.629
+berapa pH tanah yang disarankan?,panduan_perawatan,out_of_domain,0.8476
+apa itu antraknosa?,panduan_umum_penyakit,out_of_domain,0.9626
+serangga apa yang suka memakan bunga?,panduan_umum_penyakit,out_of_domain,0.7896
+apa itu penyakit bercak daun pada jagung,out_of_domain,identifikasi_gejala,0.8457

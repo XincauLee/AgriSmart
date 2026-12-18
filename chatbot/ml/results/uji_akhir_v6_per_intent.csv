@@ -1,0 +1,12 @@
+intent,n,benar,recall
+cara_memilih_bibit,20,18,0.9
+harga_produk,7,6,0.8571
+identifikasi_gejala,20,17,0.85
+jadwal,7,7,1.0
+operasional,7,5,0.7143
+out_of_domain,30,26,0.8667
+panduan_perawatan,20,19,0.95
+panduan_umum_penyakit,20,14,0.7
+status_pertumbuhan,7,7,1.0
+stok_bibit,7,7,1.0
+stok_produk,7,7,1.0
